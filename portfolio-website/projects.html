@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Syed Muhammad | TapQR, iclaude.in, Freshlaa</title>
+  <meta name="description" content="Projects by Syed Muhammad: TapQR smart QR platform, iclaude.in free file tools, and Freshlaa fresh grocery delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">Syed Muhammad</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="contact.html">Contact</a>
+        <button class="theme-btn" id="themeToggle" type="button">☾ Dark</button>
+        <a class="btn btn-primary nav-cta" href="contact.html">Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">My work</p>
+          <h1>Projects</h1>
+          <p>Three products I designed and built myself. Use the filters to see them by type — this filter is real JavaScript, not a picture of one.</p>
+        </div>
+
+        <!-- Filter buttons: data-filter must match data-category on the cards -->
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="saas">SaaS</button>
+          <button class="filter-btn" type="button" data-filter="tools">Web Tools</button>
+          <button class="filter-btn" type="button" data-filter="ecommerce">E-commerce</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-card reveal" data-category="saas">
+            <span class="card-icon" aria-hidden="true">◈</span>
+            <h3>TapQR — Smart QR Platform</h3>
+            <p><strong>Problem:</strong> Small shops reprint menus and cards every time a price changes, and customers can’t order or pay easily.</p>
+            <p><strong>What I built:</strong> One dynamic QR that opens a full digital business — profile, catalogue, WhatsApp ordering, review funnel, loyalty card, appointment booking and UPI pay-on-scan. Update anytime, never reprint.</p>
+            <p><span class="tag">SaaS</span><span class="tag">React Native</span><span class="tag">Prisma</span><span class="tag">Razorpay</span><span class="tag">₹199/mo Pro</span></p>
+            <div class="card-links"><a href="https://tapqr.shop" target="_blank" rel="noopener">Live site →</a><a href="https://github.com/syedmustakhem" target="_blank" rel="noopener">GitHub →</a></div>
+          </article>
+
+          <article class="card project-card reveal" data-category="tools">
+            <span class="card-icon" aria-hidden="true">▦</span>
+            <h3>iclaude.in — Free File Tools</h3>
+            <p><strong>Problem:</strong> Students and job seekers need an image or PDF at an exact size — 20 KB, 50 KB — and most tools only guess.</p>
+            <p><strong>What I built:</strong> A free tools site with image, PDF and video utilities, including an exact-KB compressor, merge/split PDF, JPG-to-PNG and more. Clean pages, FAQ schema, and no sign-up to use a tool.</p>
+            <p><span class="tag">Web Tools</span><span class="tag">Next.js</span><span class="tag">SEO / AEO</span><span class="tag">15+ tools</span></p>
+            <div class="card-links"><a href="https://iclaude.in" target="_blank" rel="noopener">Live site →</a><a href="https://github.com/syedmustakhem" target="_blank" rel="noopener">GitHub →</a></div>
+          </article>
+
+          <article class="card project-card reveal" data-category="ecommerce">
+            <span class="card-icon" aria-hidden="true">♥</span>
+            <h3>Freshlaa — Fresh Grocery Delivery</h3>
+            <p><strong>Problem:</strong> Ordering fresh groceries online is slow and confusing — too many steps, stale listings, no clear delivery time.</p>
+            <p><strong>What I built:</strong> A fresh grocery delivery website with a clean catalogue by category, search, cart, same-day delivery slots and a simple checkout. Fresh first, fast second.</p>
+            <p><span class="tag">E-commerce</span><span class="tag">HTML / CSS</span><span class="tag">JavaScript</span><span class="tag">In progress</span></p>
+            <div class="card-links"><a href="contact.html">Ask about it →</a><a href="index.html">Back home →</a></div>
+          </article>
+        </div>
+
+        <p class="lead reveal" style="text-align:center; margin-top:2.5rem">Want the full story behind any project? I can walk through the code, the decisions, and what I’d improve next.</p>
+        <p style="text-align:center"><a class="btn btn-primary" href="contact.html">Discuss a Project</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">Syed Muhammad</span></a><p>Web Developer — building products people actually use.</p></div>
+      <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="blog.html">Blog</a><a href="testimonials.html">Testimonials</a></nav>
+      <div><a href="https://github.com/syedmustakhem" target="_blank" rel="noopener">GitHub</a><br /><a href="https://tapqr.shop" target="_blank" rel="noopener">TapQR</a><br /><a href="https://iclaude.in" target="_blank" rel="noopener">iclaude.in</a></div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> Syed Muhammad. Week 1 portfolio — WeIntern.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

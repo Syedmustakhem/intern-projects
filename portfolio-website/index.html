@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Muhammad — Web Developer | Portfolio</title>
+  <meta name="description" content="Syed Muhammad is a web developer and engineering student building TapQR, iclaude.in and Freshlaa. Clean, responsive websites that real businesses use." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Syed Muhammad home"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">Syed Muhammad</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-btn" id="themeToggle" type="button">☾ Dark</button>
+        <a class="btn btn-primary nav-cta" href="contact.html">Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: name, title, short intro — the first thing a reviewer sees -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Web Developer • Engineering Student</p>
+          <h1>Hi, I’m Syed Muhammad.<br /><span>I build websites people actually use.</span></h1>
+          <p class="lead">I’m a web developer and founder of TapQR and iclaude.in. I build clean, fast, responsive websites — from a smart-QR platform for local businesses to free file tools used by students and job seekers.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html">View My Projects</a>
+            <a class="btn btn-secondary" href="contact.html">Contact Me</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>3</strong><span>live products</span></div>
+            <div><strong>15+</strong><span>tools shipped</span></div>
+            <div><strong>100%</strong><span>responsive</span></div>
+          </div>
+        </div>
+        <aside class="profile-card reveal" aria-label="About Syed at a glance">
+          <span class="avatar" aria-hidden="true">SM</span>
+          <h2>Syed Muhammad</h2>
+          <p class="lead">Web Developer Intern, WeIntern Pvt Ltd</p>
+          <ul>
+            <li>Building TapQR — one QR for a whole business</li>
+            <li>Built iclaude.in — free image, PDF &amp; video tools</li>
+            <li>Building Freshlaa — fresh grocery delivery</li>
+            <li>Focus: HTML, CSS, JavaScript, React &amp; responsive design</li>
+          </ul>
+          <a class="btn btn-secondary" href="about.html">More About Me →</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Skills preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">What I do</p><h2>Skills &amp; technologies</h2><p>The tools I use every day to take an idea from a blank page to a live website.</p></div>
+        <ul class="skills-list reveal" style="justify-content:center">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Tailwind CSS</li><li>Git &amp; GitHub</li><li>Responsive Design</li><li>UI / UX</li>
+        </ul>
+        <p style="text-align:center; margin-top:1.5rem"><a class="btn btn-secondary" href="skills.html">View Full Skills Page →</a></p>
+      </div>
+    </section>
+
+    <!-- Featured projects -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Featured work</p><h2>Projects I built myself</h2><p>Three real products, not classroom demos. Each one solves a real problem for real users.</p></div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <span class="card-icon" aria-hidden="true">◈</span>
+            <h3>TapQR — Smart QR Platform</h3>
+            <p>One dynamic QR becomes a business profile, menu, orders, reviews and payments. No app needed to scan.</p>
+            <p><span class="tag">SaaS</span><span class="tag">React</span><span class="tag">Razorpay</span></p>
+            <div class="card-links"><a href="https://tapqr.shop" target="_blank" rel="noopener">Live site →</a><a href="projects.html">Details →</a></div>
+          </article>
+          <article class="card reveal">
+            <span class="card-icon" aria-hidden="true">▦</span>
+            <h3>iclaude.in — Free File Tools</h3>
+            <p>Free online image, PDF and video tools — including an exact-KB compressor built for exam and job forms.</p>
+            <p><span class="tag">Web Tools</span><span class="tag">Next.js</span><span class="tag">SEO</span></p>
+            <div class="card-links"><a href="https://iclaude.in" target="_blank" rel="noopener">Live site →</a><a href="projects.html">Details →</a></div>
+          </article>
+          <article class="card reveal">
+            <span class="card-icon" aria-hidden="true">♥</span>
+            <h3>Freshlaa — Fresh Grocery Delivery</h3>
+            <p>Fresh groceries, ordered in minutes and delivered the same day — with a clean catalogue, cart and checkout.</p>
+            <p><span class="tag">E-commerce</span><span class="tag">HTML / CSS</span><span class="tag">JavaScript</span></p>
+            <div class="card-links"><a href="projects.html">Details →</a><a href="contact.html">Ask about it →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">Testimonials</p><h2>What people say</h2></div>
+        <div class="grid-3">
+          <figure class="card reveal"><blockquote>“Syed builds fast and explains every decision. The site looks like it came from a team, not one student.”</blockquote><figcaption><strong>Business owner</strong> — TapQR user</figcaption></figure>
+          <figure class="card reveal"><blockquote>“The exact-KB tool saved my exam form. Simple, fast, and it did exactly what it promised.”</blockquote><figcaption><strong>Student</strong> — iclaude.in user</figcaption></figure>
+          <figure class="card reveal"><blockquote>“Clean code, clear structure, and it works perfectly on my phone. That’s what I look for in a developer.”</blockquote><figcaption><strong>Reviewer</strong> — WeIntern</figcaption></figure>
+        </div>
+        <p style="text-align:center; margin-top:2.5rem"><a class="btn btn-secondary" href="testimonials.html">All Testimonials →</a> <a class="btn btn-secondary" href="blog.html">Read the Blog →</a> <a class="btn btn-primary" href="contact.html">Let’s Work Together</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">Syed Muhammad</span></a><p>Web Developer — building products people actually use.</p></div>
+      <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="blog.html">Blog</a><a href="testimonials.html">Testimonials</a></nav>
+      <div><a href="https://github.com/syedmustakhem" target="_blank" rel="noopener">GitHub</a><br /><a href="https://tapqr.shop" target="_blank" rel="noopener">TapQR</a><br /><a href="https://iclaude.in" target="_blank" rel="noopener">iclaude.in</a></div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> Syed Muhammad. Week 1 portfolio — WeIntern.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
