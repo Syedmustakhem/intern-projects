@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Challenge — Flexbox, Grid &amp; Animation | Syed Muhammad</title>
+  <meta name="description" content="Week 1, Task 3 at WeIntern: three CSS mini-exercises by Syed Muhammad — a Flexbox testimonial row, a Grid gallery of six TapQR features, and one fade-in-and-lift animation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="CSS Challenge home"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">Syed Muhammad</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="#flexbox">Flexbox</a>
+        <a href="#grid">Grid</a>
+        <a href="#animation">Animation</a>
+        <button class="theme-btn" id="themeToggle" type="button">☾ Dark</button>
+        <a class="btn btn-primary nav-cta" href="../portfolio-website/index.html">My Portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: one line per exercise, so the reviewer sees the plan at once -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">WeIntern — Week 1 · Task 3 · CSS Challenge</p>
+        <h1>Three exercises.<br /><span>One idea each.</span></h1>
+        <p class="lead">Flexbox lays things out in one direction. Grid lays them out in two. Animation makes the result feel alive — used once, and kept subtle.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#flexbox">Start with Flexbox</a>
+          <a class="btn btn-secondary" href="#grid">Skip to Grid</a>
+        </div>
+        <p class="hero-note">Same colours, same font and same spacing as my portfolio — one design system, three exercises.</p>
+      </div>
+    </section>
+
+    <!-- 3a. FLEXBOX — 3 testimonial cards in a row, stacked on mobile -->
+    <section class="section" id="flexbox" aria-labelledby="flexbox-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Exercise 3a · Flexbox</p>
+          <h2 id="flexbox-title">Three cards in a row — until the screen says otherwise</h2>
+          <p>These are real TapQR business owners, the same three from the landing page. On desktop they sit side by side; below 768px they stack into one column. That switch is one line: <code>flex-direction: column</code>.</p>
+        </div>
+
+        <!-- .flex-row is the exercise: display:flex, one row, equal cards -->
+        <div class="flex-row reveal">
+          <article class="card flex-card">
+            <p class="stars" aria-label="Rated 5 out of 5">★★★★★</p>
+            <blockquote>“Customers scan the QR on the table and order straight from WhatsApp. No app, no printed menu to reprint.”</blockquote>
+            <p class="card-author"><strong>Priya</strong><span>Cafe owner</span></p>
+          </article>
+
+          <article class="card flex-card">
+            <p class="stars" aria-label="Rated 5 out of 5">★★★★★</p>
+            <blockquote>“My Google reviews went up because happy customers are sent straight there, and unhappy ones come to me first.”</blockquote>
+            <p class="card-author"><strong>Rahul</strong><span>Salon owner</span></p>
+          </article>
+
+          <article class="card flex-card">
+            <p class="stars" aria-label="Rated 5 out of 5">★★★★★</p>
+            <blockquote>“One QR on the counter does the whole job — profile, catalogue, directions and payments. It just works.”</blockquote>
+            <p class="card-author"><strong>Anita</strong><span>Boutique owner</span></p>
+          </article>
+        </div>
+
+        <p class="exercise-note reveal"><strong>What to look for:</strong> <code>justify-content: space-between</code> spreads the cards across the row, <code>align-items: stretch</code> makes them the same height, and <code>gap</code> is the only spacing — no margins fighting each other.</p>
+      </div>
+    </section>
+
+    <!-- 3b. GRID — 6 items, repeat() + auto-fit, rearranges itself -->
+    <section class="section section-alt" id="grid" aria-labelledby="grid-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Exercise 3b · Grid</p>
+          <h2 id="grid-title">Six features, one line of Grid</h2>
+          <p>Six real TapQR features. The whole layout is <code>repeat(auto-fit, minmax(250px, 1fr))</code> — the browser decides how many columns fit, so I never write a breakpoint for this section at all.</p>
+        </div>
+
+        <!-- .grid-gallery is the exercise: 6 items, same card, auto columns -->
+        <div class="grid-gallery reveal">
+          <article class="card grid-card">
+            <span class="tile" aria-hidden="true">QR</span>
+            <h3>Dynamic QR Codes</h3>
+            <p>Update the link anytime. Never reprint the code.</p>
+          </article>
+          <article class="card grid-card">
+            <span class="tile" aria-hidden="true">ID</span>
+            <h3>Digital Business Profile</h3>
+            <p>Logo, hours, contact and social links in one place.</p>
+          </article>
+          <article class="card grid-card">
+            <span class="tile" aria-hidden="true">WA</span>
+            <h3>Scan-to-WhatsApp Ordering</h3>
+            <p>Customers build a cart and order on WhatsApp.</p>
+          </article>
+          <article class="card grid-card">
+            <span class="tile" aria-hidden="true">5★</span>
+            <h3>Review Funnel</h3>
+            <p>Happy customers to Google, unhappy ones to you privately.</p>
+          </article>
+          <article class="card grid-card">
+            <span class="tile" aria-hidden="true">♥</span>
+            <h3>Loyalty Card &amp; Specials</h3>
+            <p>One stamp a day, and offers that expire on their own.</p>
+          </article>
+          <article class="card grid-card">
+            <span class="tile" aria-hidden="true">↗</span>
+            <h3>Scan Analytics</h3>
+            <p>Total scans, top QRs, devices and locations.</p>
+          </article>
+        </div>
+
+        <p class="exercise-note reveal"><strong>What to look for:</strong> resize the window — 3 columns become 2, then 1, with no media query in this section. <code>minmax(250px, 1fr)</code> is the rule: never narrower than 250px, otherwise share the space equally.</p>
+      </div>
+    </section>
+
+    <!-- 3c. ANIMATION — ONE animation: fade-in and lift, used everywhere -->
+    <section class="section" id="animation" aria-labelledby="animation-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Exercise 3c · Animation</p>
+          <h2 id="animation-title">One animation, used with restraint</h2>
+          <p>I picked one effect for the whole page: <strong>fade-in and lift</strong>. Cards arrive gently as you scroll, and rise 4px on hover. Nothing spins, nothing bounces — the animation supports the content, it never distracts from it.</p>
+        </div>
+
+        <!-- .demo-row: the same animation, isolated so it is easy to test -->
+        <div class="demo-row reveal">
+          <article class="card demo-card">
+            <h3>Hover me</h3>
+            <p>Move your mouse over this card. It lifts 4px in 0.2 seconds — <code>transition</code> + <code>transform</code>.</p>
+            <a class="btn btn-primary" href="#flexbox">See Flexbox again</a>
+          </article>
+          <article class="card demo-card">
+            <h3>Scroll me</h3>
+            <p>Scroll up and down. Cards fade in the first time they enter the screen, then stay put — the observer stops watching them.</p>
+            <a class="btn btn-secondary" href="#grid">See Grid again</a>
+          </article>
+          <article class="card demo-card">
+            <h3>Replay it</h3>
+            <p>Press the button. It removes the visible state and adds it back, so the fade-in runs again from the start.</p>
+            <button class="btn btn-primary" id="replayBtn" type="button">Replay the animation</button>
+          </article>
+        </div>
+
+        <p class="exercise-note reveal"><strong>What to look for:</strong> <code>@keyframes fade-up</code> runs once when the page loads (the hero). After that, <code>.reveal</code> + <code>.is-visible</code> do the same move on scroll, driven by one IntersectionObserver in <code>js/script.js</code>. And if a visitor prefers reduced motion, the animation turns itself off — see the last rule in the stylesheet.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Syed Muhammad</strong> — Web Developer Intern, WeIntern · Week 1, Task 3</p>
+      <p><a href="../portfolio-website/index.html">Portfolio</a> · <a href="../business-landing-page/index.html">TapQR landing page</a> · <a href="https://github.com/syedmustakhem" target="_blank" rel="noreferrer">GitHub</a></p>
+      <p>© <span id="year">2026</span> Syed Muhammad. Built with HTML, CSS and a little JavaScript — no framework.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" hidden>↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+/* Syed Muhammad — CSS Challenge
+   Task 3, Week 1 — WeIntern
+   Three mini-exercises, one stylesheet. Same colours and font as the
+   portfolio, so all three Week 1 projects look like one person's work. */
+
+:root {
+  --blue: #2447f9;
+  --blue-dark: #1a35c2;
+  --navy: #0a1020;
+  --ink: #17203a;
+  --muted: #5b6478;
+  --bg: #ffffff;
+  --bg-soft: #f8fafc;
+  --card: #ffffff;
+  --line: #e6eaf2;
+  --radius: 18px;
+  --shadow: 0 10px 30px rgba(10, 16, 32, 0.08);
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Base — same reset the portfolio uses, so nothing here surprises anyone */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+a { color: var(--blue); }
+h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; color: var(--navy); }
+h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); margin: 0.4rem 0 1rem; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.2rem); margin: 0 0 0.6rem; }
+h3 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+p { margin: 0 0 1rem; }
+code { font-size: 0.9em; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 6px; padding: 0.1rem 0.35rem; }
+
+.container { width: min(1120px, 92%); margin-inline: auto; }
+.section { padding: 4.5rem 0; }
+.section-alt { background: var(--bg-soft); }
+.section-head { max-width: 680px; margin: 0 auto 2.5rem; text-align: center; }
+.section-head p:last-child { color: var(--muted); }
+.eyebrow { margin: 0 0 0.6rem; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); }
+.lead { font-size: 1.12rem; color: var(--muted); }
+.exercise-note { max-width: 680px; margin: 2rem auto 0; text-align: center; color: var(--muted); }
+
+/* Buttons — copied from the portfolio, so buttons match across projects */
+.btn { display: inline-block; padding: 0.85rem 1.5rem; border-radius: 999px; border: 1px solid transparent; font: inherit; font-weight: 600; text-decoration: none; text-align: center; cursor: pointer; transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease; }
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: var(--blue); color: #fff; box-shadow: 0 8px 20px rgba(36, 71, 249, 0.25); }
+.btn-primary:hover { background: var(--blue-dark); }
+.btn-secondary { background: var(--card); color: var(--navy); border-color: var(--line); }
+.btn-secondary:hover { border-color: var(--blue); color: var(--blue); }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid rgba(36, 71, 249, 0.35); outline-offset: 2px; }
+
+/* Header — sticky nav, same as the portfolio. Flexbox again: logo left, links right */
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 1px solid var(--line); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
+.logo { display: inline-flex; align-items: center; gap: 0.55rem; text-decoration: none; color: var(--navy); font-weight: 800; font-size: 1.2rem; }
+.logo-mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: var(--blue); color: #fff; }
+.primary-nav { display: flex; align-items: center; gap: 1.5rem; }
+.primary-nav a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 500; }
+.primary-nav a:not(.btn):hover { color: var(--blue); }
+.nav-toggle { display: none; background: none; border: 0; padding: 0.6rem; cursor: pointer; }
+.nav-toggle span { display: block; width: 24px; height: 2px; margin: 5px 0; background: var(--navy); border-radius: 2px; }
+
+/* Hero — centred, and the one place @keyframes runs on page load */
+.hero { padding: 4.5rem 0 3.5rem; text-align: center; background: var(--bg-soft); animation: fade-up 0.6s ease both; }
+.hero .lead { max-width: 640px; margin: 0 auto 1.5rem; }
+.hero-actions { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
+.hero-note { margin: 1.5rem auto 0; font-size: 0.92rem; color: var(--muted); }
+
+/* Shared card — one style for every exercise, so the comparison is fair */
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.6rem; }
+.card blockquote { margin: 0 0 1rem; font-size: 1.05rem; }
+.stars { color: #f59e0b; letter-spacing: 0.1em; margin-bottom: 0.6rem; }
+.card-author { margin: 0; display: flex; flex-direction: column; }
+.card-author span { color: var(--muted); font-size: 0.92rem; }
+
+/* --- 3a. FLEXBOX -------------------------------------------------------
+   Flexbox is 1-dimensional: it controls one row OR one column at a time.
+   justify-content spreads cards across the row, align-items: stretch
+   makes them equal height, gap is the only spacing, and flex: 1 1 280px
+   means "grow, shrink, but never narrower than 280px". */
+.flex-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 1.5rem;
+}
+.flex-card { flex: 1 1 280px; }
+
+/* --- 3b. GRID -----------------------------------------------------------
+   Grid is 2-dimensional: rows AND columns together. One line does the
+   whole layout — repeat(auto-fit, minmax(250px, 1fr)) means "fit as many
+   250px-or-wider columns as you can, and share leftover space equally".
+   No media query needed here: the columns rearrange themselves. */
+.grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.grid-card h3 { margin-top: 0.9rem; }
+.tile { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: rgba(36, 71, 249, 0.1); color: var(--blue); font-weight: 800; font-size: 0.95rem; }
+
+/* --- 3c. ANIMATION — one effect: fade-in and lift -----------------------
+   transition says "when transform or opacity changes, take 0.2s and ease".
+   transform: translateY(-4px) is the lift. The same transition is reused
+   for the hover lift AND the scroll reveal, so it stays one animation. */
+.card { transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.4s ease; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(10, 16, 32, 0.12); }
+
+/* Scroll reveal: cards start invisible and 14px low; JS adds .is-visible
+   when they enter the screen, and the transition above animates the move. */
+.reveal { opacity: 0; transform: translateY(14px); }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+/* The only @keyframes in the file: the hero's entrance on first paint. */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Demo row for 3c — plain Flexbox again, so the demo cards behave like 3a */
+.demo-row { display: flex; gap: 1.5rem; align-items: stretch; }
+.demo-card { flex: 1 1 280px; display: flex; flex-direction: column; }
+.demo-card .btn { margin-top: auto; align-self: flex-start; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); padding: 2.5rem 0; background: var(--bg-soft); }
+.footer-inner { text-align: center; color: var(--muted); }
+.footer-inner p { margin: 0 0 0.5rem; }
+
+/* --- Responsive: the handbook's 768px rule ----------------------------
+   Below 768px every row becomes one column. The Grid section needs no
+   rule at all — auto-fit already handled it. */
+@media (max-width: 768px) {
+  .flex-row, .demo-row { flex-direction: column; }
+  .primary-nav { display: none; flex-direction: column; align-items: flex-start; gap: 1rem; position: absolute; top: 68px; left: 0; right: 0; padding: 1rem 4%; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .primary-nav.is-open { display: flex; }
+  .nav-toggle { display: block; }
+  .section { padding: 3rem 0; }
+}
+
+/* Accessibility: if the visitor asked for less motion, turn it all off. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+
+/* ---- Bonus features ---- */
+/* Dark mode: flip the variables, same as the portfolio and landing page. */
+html.dark {
+  --blue: #5b7cff;
+  --navy: #f1f4ff;
+  --ink: #e8ebf5;
+  --muted: #aab3cc;
+  --bg: #0b1226;
+  --bg-soft: #111a33;
+  --card: #131e3d;
+  --line: #24304f;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+.theme-btn { padding: 0.45rem 0.7rem; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; cursor: pointer; }
+
+/* Animated underline on nav links — another animation option from the
+   handbook, done with transform so it never shifts the layout. */
+.primary-nav a:not(.btn) { position: relative; }
+.primary-nav a:not(.btn)::after {
+  content: ""; position: absolute; left: 0; bottom: -4px; height: 2px; width: 100%;
+  background: var(--blue); transform: scaleX(0); transform-origin: left;
+  transition: transform 0.25s ease;
+}
+.primary-nav a:not(.btn):hover::after { transform: scaleX(1); }
+
+/* Back-to-top button, shown by JS after scrolling */
+.back-to-top {
+  position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 60;
+  width: 48px; height: 48px; border: 0; border-radius: 50%;
+  background: var(--blue); color: #fff; font-size: 1.25rem; cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.back-to-top:hover { background: var(--blue-dark); }
