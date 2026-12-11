@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Syed Muhammad | Web Developer</title>
+  <meta name="description" content="Contact Syed Muhammad for web development work, internships or a project discussion. Email, GitHub and a contact form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">Syed Muhammad</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html" class="active" aria-current="page">Contact</a>
+        <button class="theme-btn" id="themeToggle" type="button">☾ Dark</button>
+        <a class="btn btn-primary nav-cta" href="contact.html">Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h1>Let’s build something.</h1>
+          <p class="lead">Have a project, an internship task, or just a question about TapQR or iclaude.in? Send a message — I reply within one working day.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:mustakheem63@gmail.com">mustakheem63@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/syedmustakhem" target="_blank" rel="noopener">github.com/syedmustakhem</a></li>
+            <li><strong>TapQR:</strong> <a href="https://tapqr.shop" target="_blank" rel="noopener">tapqr.shop</a></li>
+            <li><strong>iclaude.in:</strong> <a href="https://iclaude.in" target="_blank" rel="noopener">iclaude.in</a></li>
+            <li><strong>Availability:</strong> Open to internships &amp; freelance work</li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fullName">Your name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Your full name" required minlength="2" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="e.g. Website for my shop" required minlength="3" />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project, timeline and budget…" required minlength="10"></textarea>
+          </div>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+          <p class="form-success" id="formSuccess" role="status" hidden>Thanks! Your message is noted. I’ll get back to you within one working day.</p>
+          <button class="btn btn-primary btn-block" type="submit">Send Message</button>
+          <p class="form-note">This is a Week 1 demo form — no message is sent to a server yet.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">Syed Muhammad</span></a><p>Web Developer — building products people actually use.</p></div>
+      <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="blog.html">Blog</a><a href="testimonials.html">Testimonials</a></nav>
+      <div><a href="https://github.com/syedmustakhem" target="_blank" rel="noopener">GitHub</a><br /><a href="https://tapqr.shop" target="_blank" rel="noopener">TapQR</a><br /><a href="https://iclaude.in" target="_blank" rel="noopener">iclaude.in</a></div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> Syed Muhammad. Week 1 portfolio — WeIntern.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
