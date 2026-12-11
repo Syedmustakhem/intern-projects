@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Syed Muhammad | Building in Public</title>
+  <meta name="description" content="Blog preview by Syed Muhammad: how TapQR was built, the exact-KB compressor, responsive design lessons, and building products as a student." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">Syed Muhammad</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+        <button class="theme-btn" id="themeToggle" type="button">☾ Dark</button>
+        <a class="btn btn-primary nav-cta" href="contact.html">Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Additional page • Blog preview</p>
+          <h1>Building in public</h1>
+          <p>Short notes on what I’m learning while building TapQR, iclaude.in and Freshlaa. Full articles coming soon — these previews show the topics and the thinking.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <p class="eyebrow">TapQR • 4 min read</p>
+            <h3>How I built TapQR alone — and what broke first</h3>
+            <p>One QR, one business. The idea was simple. The hard part was everything after launch: pricing, reviews, and a QR that must never break when a menu changes.</p>
+            <p><span class="tag">Founder story</span><span class="tag">SaaS</span></p>
+          </article>
+          <article class="card reveal">
+            <p class="eyebrow">iclaude.in • 3 min read</p>
+            <h3>The exact-KB problem: why “compress” isn’t enough</h3>
+            <p>Exam forms ask for exactly 20 KB or 50 KB. Most tools guess. I built a compressor that targets the exact size — and learned why binary search beats trial and error.</p>
+            <p><span class="tag">Tools</span><span class="tag">Problem solving</span></p>
+          </article>
+          <article class="card reveal">
+            <p class="eyebrow">Frontend • 5 min read</p>
+            <h3>Responsive design: Flexbox vs Grid, when to use which</h3>
+            <p>Flexbox for one row, Grid for rows and columns together. I show the same card layout built both ways — and why I chose Grid for projects and Flexbox for the navbar.</p>
+            <p><span class="tag">CSS</span><span class="tag">Tutorial</span></p>
+          </article>
+          <article class="card reveal">
+            <p class="eyebrow">Student life • 3 min read</p>
+            <h3>Building products at night after college</h3>
+            <p>Small steps, every night. One feature, one fix, one deploy. That’s how TapQR and iclaude.in were built — not in one big weekend, but in a hundred small ones.</p>
+            <p><span class="tag">Journey</span><span class="tag">Productivity</span></p>
+          </article>
+          <article class="card reveal">
+            <p class="eyebrow">Freshlaa • 3 min read</p>
+            <h3>Fresh groceries need a faster checkout</h3>
+            <p>People don’t browse groceries like they browse shoes. Category first, search second, cart in two taps. That’s the whole Freshlaa design rule.</p>
+            <p><span class="tag">E-commerce</span><span class="tag">UX</span></p>
+          </article>
+          <article class="card reveal">
+            <p class="eyebrow">Career • 2 min read</p>
+            <h3>What Week 1 at WeIntern taught me</h3>
+            <p>Clean structure beats fancy effects. One stylesheet, reusable classes, real content, and a README someone else can actually follow.</p>
+            <p><span class="tag">Internship</span><span class="tag">Week 1</span></p>
+          </article>
+        </div>
+        <p style="text-align:center; margin-top:2.5rem"><a class="btn btn-primary" href="contact.html">Suggest a Topic</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">Syed Muhammad</span></a><p>Web Developer — building products people actually use.</p></div>
+      <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="blog.html">Blog</a><a href="testimonials.html">Testimonials</a></nav>
+      <div><a href="https://github.com/syedmustakhem" target="_blank" rel="noopener">GitHub</a><br /><a href="https://tapqr.shop" target="_blank" rel="noopener">TapQR</a><br /><a href="https://iclaude.in" target="_blank" rel="noopener">iclaude.in</a></div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> Syed Muhammad. Week 1 portfolio — WeIntern.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
